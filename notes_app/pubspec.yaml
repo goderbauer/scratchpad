@@ -1,0 +1,43 @@
+name: notes_app
+description: A Dart on Google Cloud experiment
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+publish_to: none
+
+environment:
+  sdk: ^3.14.0-167.0.dev
+
+dependencies:
+  google_cloud_auth:
+    git:
+      url: https://github.com/googleapis/google-cloud-dart.git
+      path: pkgs/google_cloud_auth
+      ref: 36e6ddc35efb9a5ff6a6ca5f4fe02ee9c42b343a
+  google_cloud_firestore: ^0.5.1
+  google_cloud_logging: ^0.6.0+2
+  google_cloud_pubsub:
+    git:
+      url: https://github.com/googleapis/google-cloud-dart.git
+      path: pkgs/google_cloud_pubsub
+      ref: 36e6ddc35efb9a5ff6a6ca5f4fe02ee9c42b343a
+  google_cloud_secretmanager_v1: ^0.5.5
+  google_cloud_shelf: ^0.6.0+2
+  google_cloud_storage:
+    git:
+      url: https://github.com/googleapis/google-cloud-dart.git
+      path: pkgs/google_cloud_storage
+      ref: 36e6ddc35efb9a5ff6a6ca5f4fe02ee9c42b343a
+  http: ^1.6.0
+  shelf: ^1.4.3
+  shelf_router: ^1.1.5
+  uuid: ^4.6.0
+
+dev_dependencies:
+  lints: ^6.0.0
+
+dependency_overrides:
+  google_cloud_rpc:
+    git:
+      url: https://github.com/googleapis/google-cloud-dart.git
+      path: generated/google_cloud_rpc
+      ref: 36e6ddc35efb9a5ff6a6ca5f4fe02ee9c42b343a
